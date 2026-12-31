@@ -10,7 +10,7 @@ import Contact from './pages/Contact'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTop />
       <div className="flex min-h-screen flex-col bg-[#F8F3E9] text-[#211812]">
         <Navbar />
