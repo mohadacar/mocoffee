@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-espresso: #3B2418;
+  --color-coffee: #6F4E37;
+  --color-cream: #F8F3E9;
+  --color-caramel: #C58B55;
+  --color-dark: #211812;
+  --color-surface: #FFFFFF;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-dark);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle grain texture for hero & dark panels */
+.bg-coffee-grain {
+  background-image: radial-gradient(rgba(197, 139, 85, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F3E9;
+}
+::-webkit-scrollbar-thumb {
+  background: #C58B55;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6F4E37;
+}
